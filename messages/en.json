@@ -1,0 +1,18 @@
+{
+    "HomePage": {
+        "title": "Project Ready!",
+        "description": "You may now add components and start building.",
+        "buttonInfo": "We've already added the button component for you.",
+        "button": "Button",
+        "themeHint": "(Press {key} to toggle dark mode)"
+    },
+    "LanguageSwitcher": {
+        "label": "Language",
+        "pt": "Português",
+        "en": "English"
+    },
+    "Metadata": {
+        "title": "Next App",
+        "description": "A Next.js application with multi-language support"
+    }
+}
