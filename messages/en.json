@@ -14,5 +14,56 @@
     "Metadata": {
         "title": "Next App",
         "description": "A Next.js application with multi-language support"
+    },
+    "Sidebar": {
+        "appName": "",
+        "main": "Main",
+        "analytics": "Analytics",
+        "customers": "Customers",
+        "projects": "Projects",
+        "tasks": "Tasks",
+        "settings": "Settings",
+        "logout": "Logout",
+        "messages": "Messages",
+        "help": "Help",
+        "other": "Other",
+        "dashboard": "Dashboard",
+        "userName": "Mohamad Ibraimo",
+        "userRole": "Admin",
+        "workspace": "Workspace"
+    },
+    "Dashboard": {
+        "welcome": "Welcome",
+        "welcomeDesc": "Now you can add components and start building.",
+        "totalUsers": "Total Users",
+        "revenue": "Revenue",
+        "activeProjects": "Active Projects",
+        "pendingTasks": "Pending Tasks"
+    },
+    "Customers": {
+        "title": "Customer Management",
+        "description": "Add, edit or remove customers from your database.",
+        "add": "Add Customer",
+        "edit": "Edit",
+        "delete": "Delete",
+        "name": "Name",
+        "email": "Email",
+        "status": "Status",
+        "actions": "Actions",
+        "noResults": "No customers found.",
+        "save": "Save",
+        "cancel": "Cancel",
+        "active": "Active",
+        "inactive": "Inactive",
+        "successAdd": "Customer added successfully!",
+        "successUpdate": "Customer updated!",
+        "successDelete": "Customer removed!",
+        "deleteConfirmTitle": "Are you sure?",
+        "deleteConfirmDesc": "This action cannot be undone. This will permanently delete the customer.",
+        "confirmDelete": "Confirm",
+        "previous": "Previous",
+        "next": "Next",
+        "pageCount": "Page {current} of {total}",
+        "searchPlaceholder": "Search customers..."
     }
 }

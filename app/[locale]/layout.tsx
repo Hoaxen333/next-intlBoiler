@@ -2,11 +2,14 @@ import { Geist, Geist_Mono } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
+import { cookies } from "next/headers";
 
 import "../globals.css";
 import { ThemeProvider } from "@/components/theme-provider";
 import { cn } from "@/lib/utils";
 import { routing } from "@/i18n/routing";
+import { SidebarProvider } from "@/components/ui/sidebar";
+import { TooltipProvider } from "@/components/ui/tooltip";
 
 const fontSans = Geist({
   subsets: ["latin"],
@@ -31,7 +34,6 @@ export default async function LocaleLayout({
 }>) {
   const { locale } = await params;
 
-  // Validate that the incoming locale is supported
   if (!routing.locales.includes(locale as (typeof routing.locales)[number])) {
     notFound();
   }
@@ -39,6 +41,10 @@ export default async function LocaleLayout({
   setRequestLocale(locale);
 
   const messages = await getMessages();
+
+  // Read sidebar state from cookie (persisted by shadcn SidebarProvider)
+  const cookieStore = await cookies();
+  const defaultOpen = cookieStore.get("sidebar_state")?.value !== "false";
 
   return (
     <html
@@ -52,9 +58,15 @@ export default async function LocaleLayout({
       )}
     >
       <body>
-        <NextIntlClientProvider messages={messages}>
-          <ThemeProvider>{children}</ThemeProvider>
-        </NextIntlClientProvider>
+        <TooltipProvider>
+          <NextIntlClientProvider messages={messages}>
+            <ThemeProvider>
+              <SidebarProvider defaultOpen={defaultOpen}>
+                {children}
+              </SidebarProvider>
+            </ThemeProvider>
+          </NextIntlClientProvider>
+        </TooltipProvider>
       </body>
     </html>
   );

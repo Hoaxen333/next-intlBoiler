@@ -14,5 +14,56 @@
     "Metadata": {
         "title": "Next App",
         "description": "Uma aplicação Next.js com suporte multi-idioma"
+    },
+    "Sidebar": {
+        "appName": "",
+        "main": "Principal",
+        "analytics": "Análises",
+        "customers": "Clientes",
+        "projects": "Projetos",
+        "tasks": "Tarefas",
+        "settings": "Configurações",
+        "logout": "Sair",
+        "messages": "Mensagens",
+        "help": "Ajuda",
+        "other": "Outros",
+        "dashboard": "Dashboard",
+        "userName": "Mohamad Ibraimo",
+        "userRole": "Admin",
+        "workspace": "Workspace"
+    },
+    "Dashboard": {
+        "welcome": "Bem-vindo",
+        "welcomeDesc": "Agora podes adicionar componentes e começar a construir.",
+        "totalUsers": "Total de Utilizadores",
+        "revenue": "Receita",
+        "activeProjects": "Projetos Ativos",
+        "pendingTasks": "Tarefas Pendentes"
+    },
+    "Customers": {
+        "title": "Gestão de Clientes",
+        "description": "Adiciona, edita ou remove clientes da tua base de dados.",
+        "add": "Adicionar Cliente",
+        "edit": "Editar",
+        "delete": "Eliminar",
+        "name": "Nome",
+        "email": "Email",
+        "status": "Estado",
+        "actions": "Ações",
+        "noResults": "Nenhum cliente encontrado.",
+        "save": "Guardar",
+        "cancel": "Cancelar",
+        "active": "Ativo",
+        "inactive": "Inativo",
+        "successAdd": "Cliente adicionado com sucesso!",
+        "successUpdate": "Cliente atualizado!",
+        "successDelete": "Cliente removido!",
+        "deleteConfirmTitle": "Tens a certeza?",
+        "deleteConfirmDesc": "Esta ação não pode ser desfeita. Isto irá apagar permanentemente o cliente.",
+        "confirmDelete": "Confirmar",
+        "previous": "Anterior",
+        "next": "Próximo",
+        "pageCount": "Página {current} de {total}",
+        "searchPlaceholder": "Pesquisar clientes..."
     }
 }
